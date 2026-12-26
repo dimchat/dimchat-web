@@ -1,11 +1,11 @@
 :root {
-  --ink: #112737;
-  --blue: #164bd4;
-  --muted: #465969;
-  --rule: #c9d5dc;
+  --ink: #e6f4f7;
+  --blue: #62eac7;
+  --muted: #aec4cc;
+  --rule: #294349;
   font: 17px/1.6 "Helvetica Neue", Arial, sans-serif;
   color: var(--ink);
-  background: #f7f9f8;
+  background: #081419;
 }
 * { box-sizing: border-box; }
 body { margin: auto; width: min(1220px, 88%); }
@@ -21,7 +21,7 @@ header, nav, footer, .actions {
 header, footer { padding: 1.5rem 0; font-size: .94rem; }
 header { justify-content: space-between; }
 nav a, .brand { color: var(--ink); }
-.brand { font-size: 2rem; font-weight: 800; letter-spacing: -.075em; }
+.brand { font-size: 2rem; font-weight: 800; letter-spacing: .05em; display:flex; align-items:center; gap:.5rem; font-family:monospace; }
 section, footer { border-top: 1px solid var(--rule); }
 section { padding: clamp(3rem, 6vw, 6rem) 0; }
 .hero {
@@ -39,7 +39,7 @@ section { padding: clamp(3rem, 6vw, 6rem) 0; }
   margin: 0;
 }
 h1, h2, h3 { margin: .4em 0; line-height: 1.05; letter-spacing: -.045em; }
-h1 { font-size: clamp(3rem, 5.55vw, 5rem); }
+h1 { font-size: clamp(3rem, 5.55vw, 5rem); font-family: "SFMono-Regular", Consolas, monospace; }
 h1 span, .languages span { color: var(--blue); }
 h2 { font-size: clamp(2.35rem, 4vw, 3.4rem); }
 h3 { font-size: 1.6rem; }
@@ -47,10 +47,10 @@ h3 span { font-size: .9rem; letter-spacing: normal; color: var(--blue); margin-l
 p { color: var(--muted); }
 .intro { font-size: 1.18rem; max-width: 29em; }
 .actions { margin-top: 1.8rem; font-size: .96rem; }
-.primary { color: white; background: var(--blue); padding: .75rem 1.25rem; border-radius: 5px; }
-.primary:hover { background: #103cae; }
-figure { margin: 0; background: #10263a; color: #f6fbff; border-radius: 12px; overflow: hidden; }
-.signal { position: relative; background: radial-gradient(ellipse at center, #1a4260, #10263a 72%); }
+.primary { color: #07181a; background: var(--blue); padding: .75rem 1.25rem; border-radius: 5px; }
+.primary:hover { background: #95ffdf; }
+figure { margin: 0; background: #0c2027; border: 1px solid var(--rule); color: #f6fbff; border-radius: 3px; overflow: hidden; }
+.signal { position: relative; background: linear-gradient(#518d8c19 1px, transparent 1px), linear-gradient(90deg, #518d8c19 1px, transparent 1px); }
 canvas { display: block; width: 100%; }
 .signal span {
   position: absolute;
@@ -106,10 +106,27 @@ footer span { margin-right: auto; }
   .columns, .languages { grid-template-columns: 1fr; }
   .intro { font-size: 1rem; }
   .stage code { font-size: .85rem; }
-  h1 { font-size: min(10.5vw, 3rem); }
+  h1 { font-size: min(11vw, 3rem); }
   .label { font-size: .72rem; }
 }
 
 @media (min-width: 941px) {
   .stage { min-height: 8.1rem; }
+}
+
+.brand img { filter: invert(1); mix-blend-mode: screen; }
+.signal { background-size: 24px 24px; }
+.steps, .languages, nav, .archive { font-family: "SFMono-Regular", Consolas, monospace; }
+#signature { text-align: center; }
+#signature figure { background: transparent; border: none; margin-inline: auto; }
+#signature blockquote {
+  margin: 0;
+  font: clamp(1rem, 2vw, 1.5rem)/2.1 "Songti SC", "Noto Serif CJK SC", serif;
+  letter-spacing: .06em;
+}
+#signature figcaption { padding: 1.25rem 0; color: var(--muted); }
+.archive { font-size: .8rem; }
+@media (max-width: 400px) {
+  nav { font-size: .82rem; }
+  .stage code { font-size: .75rem; }
 }

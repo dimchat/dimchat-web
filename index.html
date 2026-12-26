@@ -4,22 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DIM — Decentralized Instant Messaging Protocol</title>
-  <meta name="description" content="Build encrypted messaging into your application with DIM. Explore the identity and message formats, the protocol specification and six open-source SDKs.">
+  <meta name="description" content="Explore DIMP, the open protocol for decentralized instant messaging. Read the MKM identity and DKD message specifications and inspect the packet flow.">
   <link rel="canonical" href="https://www.dim.chat/">
-  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="images/dim-avatar.png">
   <meta property="og:title" content="DIM — Decentralized Instant Messaging Protocol">
-  <meta property="og:description" content="Follow a message from sender to recipient and explore the open-source SDKs.">
+  <meta property="og:description" content="Explore identity verification, encryption and signatures in the DIM protocol.">
   <meta property="og:url" content="https://www.dim.chat/">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="css/dim.css">
 </head>
 <body>
   <header>
-    <a class="brand" href="./" aria-label="DIM home">ĐIM</a>
+    <a class="brand" href="./" aria-label="DIM home"><img src="images/dim-avatar.png" alt="" width="38" height="38">DIM</a>
     <nav aria-label="Main">
       <a href="#protocol">Protocol</a>
       <a href="#sdks">SDKs</a>
-      <a href="#applications">Applications</a>
+      <a href="#signature">Signature</a>
     </nav>
     <a class="github" href="https://github.com/dimchat">GitHub ↗</a>
   </header>
@@ -27,11 +27,11 @@
     <section class="hero">
       <div>
         <p class="label">Decentralized Instant Messaging Protocol</p>
-        <h1>Private messages<br>between apps<span>.</span></h1>
-        <p class="intro">DIM gives people and agents a way to exchange end-to-end encrypted messages across applications. Each peer controls its own identity.</p>
+        <h1>Identity &amp;<br>messaging<span>.</span></h1>
+        <p class="intro">DIMP defines how peers verify each other’s identities and exchange end-to-end encrypted messages over a shared transport.</p>
         <div class="actions">
           <a class="primary" href="#sdks">Explore SDKs ↓</a>
-          <a href="https://github.com/dimchat/DIMP">Read the protocol ↗</a>
+          <a href="https://github.com/dimchat/DIMP">Read DIMP ↗</a>
         </div>
       </div>
       <figure>
@@ -41,22 +41,22 @@
         </div>
         <figcaption>
           <div class="steps" hidden role="group" aria-label="Message stages">
-            <button aria-pressed="true" data-stage="0">Compose</button>
-            <button aria-pressed="false" data-stage="1">Transmit</button>
-            <button aria-pressed="false" data-stage="2">Receive</button>
+            <button aria-pressed="true" data-stage="0">Instant</button>
+            <button aria-pressed="false" data-stage="1">Secure</button>
+            <button aria-pressed="false" data-stage="2">Reliable</button>
           </div>
           <div aria-live="polite">
             <div class="stage">
-              <code>“Meet me at the library.”</code>
-              <p>Alice checks Bob’s public key and addresses the message to his DIM ID.</p>
+              <code>InstantMessage / envelope + content</code>
+              <p>Alice addresses Bob by DIM ID. The envelope identifies both peers. The content holds her text.</p>
             </div>
             <div class="stage">
-              <code>Encrypted payload · Signed by Alice</code>
-              <p>Alice’s app encrypts the message and signs the ciphertext. The packet travels directly or through a relay.</p>
+              <code>SecureMessage / data + key</code>
+              <p>Alice encrypts the content with a symmetric key and encrypts that key for Bob using his verified public key.</p>
             </div>
             <div class="stage">
-              <code>“Meet me at the library.”</code>
-              <p>Bob’s app verifies Alice’s signature, then uses his private key to recover the message.</p>
+              <code>ReliableMessage / data + key + signature</code>
+              <p>Alice signs the ciphertext. Bob verifies the signature, opens the encrypted key and decrypts the content.</p>
             </div>
           </div>
         </figcaption>
@@ -77,11 +77,10 @@
           <a href="https://github.com/dimchat/DIMP/blob/master/DaoKeDao-Message.md">Message specification ↗</a>
         </article>
       </div>
-      <p class="transport">Two apps can exchange packets over a shared transport. An optional Station can help peers look up identity documents, relay messages and hold them while a recipient is offline.</p>
+      <p class="transport">Peers can exchange packets directly. A Station is an optional service for document lookup, relaying and offline delivery.</p>
       <div class="actions">
         <a href="DIM_whitepaper_EN.pdf">White paper (PDF) ↗</a>
         <a href="https://github.com/dimchat/DIMP/blob/master/zh-CN/TechnicalWhitePaper.md" lang="zh-CN">中文白皮书 ↗</a>
-        <a href="https://vimeo.com/381435904">DIM in a nutshell ↗</a>
       </div>
     </section>
     <section id="sdks">
@@ -97,16 +96,15 @@
       </div>
       <a href="https://github.com/dimchat">Browse core libraries and plugins ↗</a>
     </section>
-    <section id="applications">
-      <p class="label">Ecosystem</p>
-      <h2>Applications</h2>
-      <div class="languages">
-        <a href="https://github.com/dimpart/demo-web">Web demo <span>↗</span></a>
-        <a href="https://github.com/dimpart/demo-android">Android demo <span>↗</span></a>
-        <a href="https://github.com/dimpart/demo-ios">iOS demo <span>↗</span></a>
-        <a href="https://tokentalk.app/">TokenTalk <span>↗</span></a>
-        <a href="https://token-talk.oss-cn-shenzhen.aliyuncs.com/dimchat.apk">DIM Chat (APK) <span>↗</span></a>
-      </div>
+    <section id="signature" aria-label="Moky’s signature">
+      <figure lang="zh-CN">
+        <blockquote>我要这天，再遮不住我眼；<br>
+          我要这地，再埋不了我心。<br>
+          我要这众生，都明白我意；<br>
+          我要那诸佛，都烟消云散！</blockquote>
+        <figcaption>—— 齐天 @2018.12.12</figcaption>
+      </figure>
+      <a class="archive" href="https://github.com/dimchat/dimchat.github.io/blob/840af39ec7997727452d0d4e4c8f4019105d79f5/index.html">Moky · Original page ↗</a>
     </section>
   </main>
   <footer>
