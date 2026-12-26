@@ -1,0 +1,115 @@
+:root {
+  --ink: #112737;
+  --blue: #164bd4;
+  --muted: #465969;
+  --rule: #c9d5dc;
+  font: 17px/1.6 "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: #f7f9f8;
+}
+* { box-sizing: border-box; }
+body { margin: auto; width: min(1220px, 88%); }
+a { color: var(--blue); font-weight: 550; text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: .25em; }
+a:focus-visible, button:focus-visible { outline: 3px solid #ec8045; outline-offset: 4px; }
+header, nav, footer, .actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+header, footer { padding: 1.5rem 0; font-size: .94rem; }
+header { justify-content: space-between; }
+nav a, .brand { color: var(--ink); }
+.brand { font-size: 2rem; font-weight: 800; letter-spacing: -.075em; }
+section, footer { border-top: 1px solid var(--rule); }
+section { padding: clamp(3rem, 6vw, 6rem) 0; }
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 4%;
+  padding-block: clamp(3rem, 7vw, 7rem);
+}
+.label {
+  color: var(--blue);
+  font: 600 .8rem/1.5 "SFMono-Regular", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin: 0;
+}
+h1, h2, h3 { margin: .4em 0; line-height: 1.05; letter-spacing: -.045em; }
+h1 { font-size: clamp(3rem, 5.55vw, 5rem); }
+h1 span, .languages span { color: var(--blue); }
+h2 { font-size: clamp(2.35rem, 4vw, 3.4rem); }
+h3 { font-size: 1.6rem; }
+h3 span { font-size: .9rem; letter-spacing: normal; color: var(--blue); margin-left: .6rem; }
+p { color: var(--muted); }
+.intro { font-size: 1.18rem; max-width: 29em; }
+.actions { margin-top: 1.8rem; font-size: .96rem; }
+.primary { color: white; background: var(--blue); padding: .75rem 1.25rem; border-radius: 5px; }
+.primary:hover { background: #103cae; }
+figure { margin: 0; background: #10263a; color: #f6fbff; border-radius: 12px; overflow: hidden; }
+.signal { position: relative; background: radial-gradient(ellipse at center, #1a4260, #10263a 72%); }
+canvas { display: block; width: 100%; }
+.signal span {
+  position: absolute;
+  top: 73%;
+  left: 15%;
+  transform: translateX(-50%);
+  font: .84rem monospace;
+}
+.signal span:last-child { left: 85%; }
+figcaption { padding: 0 6% 1.6rem; }
+.steps { display: flex; border-bottom: 1px solid #466075; margin-bottom: 1.2rem; }
+button {
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  color: #c9d5df;
+  cursor: pointer;
+  flex: 1;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: .94rem;
+  padding: .65rem 0;
+}
+button[aria-pressed=true] { color: #6effd5; border-color: currentColor; }
+button:hover { color: white; }
+.stage code { color: #6effd5; font-size: .92rem; }
+.stage p { color: #d2dfeb; margin: .45rem 0 0; font-size: .95rem; }
+.steps[hidden] { display: none; }
+.stage + .stage { margin-top: 1rem; }
+.stage[hidden] + .stage { margin-top: 0; }
+.columns, .languages { display: grid; gap: 2rem; grid-template-columns: repeat(2, 1fr); margin: 2.5rem 0; }
+.columns article { border-top: 2px solid var(--ink); padding-top: 1rem; }
+.transport { max-width: 70ch; }
+.languages { grid-template-columns: repeat(3, 1fr); row-gap: 0; }
+.languages a {
+  border-top: 1px solid var(--rule);
+  color: var(--ink);
+  padding: 1.15rem 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.15rem;
+}
+footer span { margin-right: auto; }
+@media (max-width: 940px) {
+  .hero { grid-template-columns: 1fr; gap: 2.5rem; }
+  figure { max-width: 580px; width: 100%; }
+  h1 { font-size: clamp(2.55rem, 8vw, 4.8rem); }
+  .languages { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 620px) {
+  header, footer, .actions { gap: 1rem; }
+  nav { order: 1; width: 100%; justify-content: space-between; gap: .5rem; }
+  .columns, .languages { grid-template-columns: 1fr; }
+  .intro { font-size: 1rem; }
+  .stage code { font-size: .85rem; }
+  h1 { font-size: min(10.5vw, 3rem); }
+  .label { font-size: .72rem; }
+}
+
+@media (min-width: 941px) {
+  .stage { min-height: 8.1rem; }
+}

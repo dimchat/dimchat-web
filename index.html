@@ -1,483 +1,119 @@
-<!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
-	<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>DIM - A protocol and network for decentralized communication</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="DIM is an open source project of decentralized instant messaging protocol, as well as the name of the open communication platform built on top of this protocol. " />
-	<meta name="keywords" content="decentralized, blockchain, protocol, instant messaging" />
-	<meta name="author" content="DIM Foundation" />
-	
-	<!-- Global site tag (gtag.js) - Google Analytics -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-10291529-11"></script>
-	<script>
-  		window.dataLayer = window.dataLayer || [];
-  		function gtag(){dataLayer.push(arguments);}
-  		gtag('js', new Date());
-		gtag('config', 'UA-10291529-11');
-	</script>
-
-  	<!-- Facebook and Twitter integration -->
-	<meta property="og:title" content=""/>
-	<meta property="og:image" content=""/>
-	<meta property="og:url" content=""/>
-	<meta property="og:site_name" content=""/>
-	<meta property="og:description" content=""/>
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
-
-	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
-	<link rel="shortcut icon" href="favicon.ico">
-
-	<!-- <link href='https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,300,600,400italic,700' rel='stylesheet' type='text/css'> -->
-	
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Simple Line Icons -->
-	<link rel="stylesheet" href="css/simple-line-icons.css">
-	<!-- Magnific Popup -->
-	<link rel="stylesheet" href="css/magnific-popup.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-
-	<link rel="stylesheet" href="css/style.css">
-
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
-
-	</head>
-	<body>
-	<header role="banner" id="fh5co-header">
-			<div class="container">
-				<!-- <div class="row"> -->
-			    <nav class="navbar navbar-default">
-		        <div class="navbar-header">
-		        	<!-- Mobile Toggle Menu Button -->
-					<a href="#" class="js-fh5co-nav-toggle fh5co-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
-		         <a class="navbar-brand" href="index.html">ĐIM</a>
-		        </div>
-		        <div id="navbar" class="navbar-collapse collapse">
-		          <ul class="nav navbar-nav navbar-right">
-		            <li class="active"><a href="#" data-nav-section="home"><span>Introduction</span></a></li>
-		            <li><a href="#" data-nav-section="work"><span>Applications</span></a></li>
-		            <!-- <li><a href="#" data-nav-section="testimonials"><span>Contributors</span></a></li>
-		            <li><a href="#" data-nav-section="services"><span>Features</span></a></li> -->
-					<li><a href="#" data-nav-section="contact"><span>Contact</span></a></li>
-		          </ul>
-		        </div>
-			    </nav>
-			  <!-- </div> -->
-		  </div>
-	</header>
-
-	<section id="fh5co-home" data-section="home" style="background-image: url(images/full_image_2.jpg);" data-stellar-background-ratio="0.5">
-		<div class="gradient"></div>
-		<div class="container">
-			<div class="text-wrap">
-				<div class="text-inner">
-					<div class="row">
-						<div class="col-md-8 col-md-offset-2">
-							<h1 class="to-animate">Back to the Essense of the Internet.</h1>
-							<h2 class="to-animate">An <a href="https://github.com/dimchat" target="_blank" title="sourcecode">open source</a> project that provides both a decentralized instant messaging protocol and the system architecture that makes it work.</h2>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="slant"></div>
-	</section>
-
-	<section id="fh5co-intro">
-		<div class="container">
-			<div class="row row-bottom-padded-lg">
-				<div class="fh5co-block" style="background-image: url(images/img_7.jpg);">
-					<div class="overlay-darker"></div>
-					<div class="overlay"></div>
-					<div class="fh5co-text">
-						<i class="fh5co-intro-icon icon-bulb"></i>
-						<h2>Learn</h2>
-						<p>Quickly learn the idea of the next-generation decentralized instant messaging protocol.</p>
-						<p><a href="DIM_whitepaper_EN.pdf" class="btn btn-primary">WHITEPAPER</a></p>
-					</div>
-				</div>
-				<div class="fh5co-block" style="background-image: url(images/img_8.jpg);">
-					<div class="overlay-darker"></div>
-					<div class="overlay"></div>
-					<div class="fh5co-text">
-						<i class="fh5co-intro-icon icon-wrench"></i>
-						<h2>Contribute</h2>
-						<p>Get involved in the revolution of communication technology, and help make things better.</p>
-						<p><a href="https://github.com/dimchat" class="btn btn-primary">SOURCECODE</a></p>
-					</div>
-				</div>
-				<div class="fh5co-block" style="background-image: url(images/img_10.jpg);">
-					<div class="overlay-darker"></div>
-					<div class="overlay"></div>
-					<div class="fh5co-text">
-						<i class="fh5co-intro-icon icon-rocket"></i>
-						<h2>Invest</h2>
-						<p>Invest in the fuel of DIM mainnet, and benefit from the growth of the ecosystem and the community.</p>
-						<p><a href="https://uniswap.info/pair/0x4337a969f016383c1b3c6c31fb073dfe37b63ce6" class="btn btn-primary">DIM TOKEN</a></p>
-					</div>
-				</div>
-			</div>
-			<div class="row watch-video text-center to-animate">
-				<span>DIM in a Nutshell</span>
-
-				<a href="https://vimeo.com/381435904" class="popup-vimeo btn-video"><i class="icon-play2"></i></a>
-			</div>
-		</div>
-	</section>
-
-	<section id="fh5co-work" data-section="work">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 section-heading text-center">
-					<h2 class="to-animate">Applications</h2>
-					<div class="row">
-						<div class="col-md-8 col-md-offset-2 subtext to-animate">
-							<h3>Apps in the ecosystem that are powered by DIM protocol.</h3>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="row row-bottom-padded-sm">
-				<div class="col-md-4 col-sm-6 col-xxs-12">
-					<a href="https://token-talk.oss-cn-shenzhen.aliyuncs.com/dimchat.apk" class="fh5co-project-item to-animate">
-						<img src="images/dimchat.png" alt="Image" class="img-responsive">
-						<div class="fh5co-text">
-						<h2>DIM Chat</h2>
-						<span>Android App of DIM</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-4 col-sm-6 col-xxs-12">
-					<a href="http://terminal.dim.chat" class="fh5co-project-item to-animate">
-						<img src="images/terminal.png" alt="Image" class="img-responsive">
-						<div class="fh5co-text">
-						<h2>Terminal</h2>
-						<span>A Web Demo of DIM Client</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-4 col-sm-6 col-xxs-12">
-					<a href="https://tokentalk.app" class="fh5co-project-item to-animate">
-						<img src="images/tokentalk.png" alt="Image" class="img-responsive">
-						<div class="fh5co-text">
-						<h2>TokenTalk</h2>
-						<span>A Secure Chat App for DIM</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-4 col-sm-6 col-xxs-12">
-					<a href="http://desktop.dim.chat" class="fh5co-project-item to-animate">
-						<img src="images/desktop.png" alt="Image" class="img-responsive">
-						<div class="fh5co-text">
-						<h2>DIM Desktop</h2>
-						<span>GUI of DIM Web Implementation</span>
-						</div>
-					</a>
-				</div>
-
-				<div class="clearfix visible-sm-block"></div>
-
-				<div class="col-md-4 col-sm-6 col-xxs-12">
-					<a href="https://easypocket.app" class="fh5co-project-item to-animate">
-						<img src="images/easypocket.png" alt="Image" class="img-responsive">
-						<div class="fh5co-text">
-						<h2>EasyPocket</h2>
-						<span>Non-custodial Ethereum Wallet</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-4 col-sm-6 col-xxs-12">
-					<a href="#" class="fh5co-project-item to-animate">
-						<img src="images/thecircle.png" alt="Image" class="img-responsive">
-						<div class="fh5co-text">
-						<h2>THE Circle</h2>
-						<span>Community of Photographers & Models</span>
-						</div>
-					</a>
-				</div>
-				<!-- <div class="col-md-4 col-sm-6 col-xxs-12">
-					<a href="#" class="fh5co-project-item image-popup to-animate">
-						<img src="images/keepwork.png" alt="Image" class="img-responsive">
-						<div class="fh5co-text">
-						<h2>KeepWorking</h2>
-						<span>Walkie-Talkie for Construction</span>
-						</div>
-					</a>
-				</div> -->
-				
-				<div class="clearfix visible-sm-block"></div>
-
-			</div>
-			<!-- <div class="row">
-				<div class="col-md-12 text-center to-animate">
-					<p>* Demo images from <a href="http://plmd.me/" target="_blank">plmd.me</a></p>
-				</div>
-			</div> -->
-		</div>
-	</section>
-
-	<!-- <section id="fh5co-testimonials" data-section="testimonials">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 section-heading text-center">
-					<h2 class="to-animate">Contributors</h2>
-					<div class="row">
-						<div class="col-md-8 col-md-offset-2 subtext to-animate">
-							<h3>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</h3>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-4">
-					<div class="box-testimony">
-						<blockquote class="to-animate-2">
-							<p>&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.&rdquo;</p>
-						</blockquote>
-						<div class="author to-animate">
-							<figure><img src="images/person1.jpg" alt="Person"></figure>
-							<p>
-							Jean Doe, CEO <a href="http://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="box-testimony">
-						<blockquote class="to-animate-2">
-							<p>&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean. Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.&rdquo;</p>
-						</blockquote>
-						<div class="author to-animate">
-							<figure><img src="images/person2.jpg" alt="Person"></figure>
-							<p>
-							John Doe, Senior UI <a href="http://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
-							</p>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4">
-					<div class="box-testimony">
-						<blockquote class="to-animate-2">
-							<p>&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. &rdquo;</p>
-						</blockquote>
-						<div class="author to-animate">
-							<figure><img src="images/person3.jpg" alt="Person"></figure>
-							<p>
-							Chris Nash, Director <a href="http://freehtml5.co/" target="_blank">FREEHTML5.co</a> <span class="subtext">Creative Director</span>
-							</p>
-						</div>
-					</div>
-				</div>
-				
-				
-			</div>
-		</div>
-	</section> -->
-
-	<!-- <section id="fh5co-services" data-section="services">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 section-heading text-left">
-					<h2 class=" left-border to-animate">Features</h2>
-					<div class="row">
-						<div class="col-md-8 subtext to-animate">
-							<h3>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</h3>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-6 col-sm-6 fh5co-service to-animate">
-					<i class="icon to-animate-2 icon-anchor"></i>
-					<h3>Brand &amp; Strategy</h3>
-					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean</p>
-				</div>
-				<div class="col-md-6 col-sm-6 fh5co-service to-animate">
-					<i class="icon to-animate-2 icon-layers2"></i>
-					<h3>Web &amp; Interface</h3>
-					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean</p>
-				</div>
-
-				<div class="clearfix visible-sm-block"></div>
-
-				<div class="col-md-6 col-sm-6 fh5co-service to-animate">
-					<i class="icon to-animate-2 icon-video2"></i>
-					<h3>Photo &amp; Video</h3>
-					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean</p>
-				</div>
-				<div class="col-md-6 col-sm-6 fh5co-service to-animate">
-					<i class="icon to-animate-2 icon-monitor"></i>
-					<h3>CMS &amp; eCommerce</h3>
-					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean</p>
-				</div>
-				
-			</div>
-		</div>
-	</section> -->
-	<!-- <section id="fh5co-counters" style="background-image: url(images/full_image_1.jpg);" data-stellar-background-ratio="0.5">
-		<div class="fh5co-overlay"></div>
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 section-heading text-center to-animate">
-					<h2>Fun Facts</h2>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-3 col-sm-6 col-xs-12">
-					<div class="fh5co-counter to-animate">
-						<i class="fh5co-counter-icon icon-briefcase to-animate-2"></i>
-						<span class="fh5co-counter-number js-counter" data-from="0" data-to="89" data-speed="5000" data-refresh-interval="50">89</span>
-						<span class="fh5co-counter-label">Finished projects</span>
-					</div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12">
-					<div class="fh5co-counter to-animate">
-						<i class="fh5co-counter-icon icon-code to-animate-2"></i>
-						<span class="fh5co-counter-number js-counter" data-from="0" data-to="2343409" data-speed="5000" data-refresh-interval="50">2343409</span>
-						<span class="fh5co-counter-label">Line of codes</span>
-					</div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12">
-					<div class="fh5co-counter to-animate">
-						<i class="fh5co-counter-icon icon-cup to-animate-2"></i>
-						<span class="fh5co-counter-number js-counter" data-from="0" data-to="1302" data-speed="5000" data-refresh-interval="50">1302</span>
-						<span class="fh5co-counter-label">Cup of coffees</span>
-					</div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12">
-					<div class="fh5co-counter to-animate">
-						<i class="fh5co-counter-icon icon-people to-animate-2"></i>
-						<span class="fh5co-counter-number js-counter" data-from="0" data-to="52" data-speed="5000" data-refresh-interval="50">52</span>
-						<span class="fh5co-counter-label">Happy clients</span>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section> -->
-
-	<section id="fh5co-contact" data-section="contact">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 section-heading text-center">
-					<h2 class="to-animate">Stay Connected</h2>
-					<div class="row">
-						<div class="col-md-4">&nbsp;</div>
-						<div class="col-md-4 to-animate">
-							<!-- <h3>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</h3> -->
-							<br />
-							<ul class="fh5co-contact-info">
-								<li><i class="icon-envelope"></i>contact@dim.chat</li>
-								<li><i class="icon-globe"></i><a href="https://dim.group" target="_blank">Developer Community</a></li>
-							</ul>
-						</div>
-						<div class="col-md-4">&nbsp;</div>
-					</div>
-				</div>
-			</div>
-			<!-- <div class="row row-bottom-padded-md">
-				<div class="col-md-6 to-animate">
-					<h3>Contact Info</h3>
-					<ul class="fh5co-contact-info">
-						<li class="fh5co-contact-address ">
-							<i class="icon-home"></i>
-							5555 Love Paradise 56 New Clity 5655, <br>Excel Tower United Kingdom
-						</li>
-						<li><i class="icon-phone"></i> (123) 465-6789</li>
-						<li><i class="icon-envelope"></i>info@freehtml5.co</li>
-						<li><i class="icon-globe"></i> <a href="http://freehtml5.co/" target="_blank">freehtml5.co</a></li>
-					</ul>
-				</div>
-
-				<div class="col-md-6 to-animate">
-					<h3>Contact Form</h3>
-					<div class="form-group ">
-						<label for="name" class="sr-only">Name</label>
-						<input id="name" class="form-control" placeholder="Name" type="text">
-					</div>
-					<div class="form-group ">
-						<label for="email" class="sr-only">Email</label>
-						<input id="email" class="form-control" placeholder="Email" type="email">
-					</div>
-					<div class="form-group ">
-						<label for="phone" class="sr-only">Phone</label>
-						<input id="phone" class="form-control" placeholder="Phone" type="text">
-					</div>
-					<div class="form-group ">
-						<label for="message" class="sr-only">Message</label>
-						<textarea name="" id="message" cols="30" rows="5" class="form-control" placeholder="Message"></textarea>
-					</div>
-					<div class="form-group ">
-						<input class="btn btn-primary btn-lg" value="Send Message" type="submit">
-					</div>
-					</div>
-				</div> 
-
-			</div>-->
-		</div>
-		<!-- <div id="map" class="to-animate"></div> -->
-	</section>
-	
-	
-	<footer id="footer" role="contentinfo">
-		<!-- <a href="#" class="gotop js-gotop"><i class="icon-arrow-up2"></i></a> -->
-		<div class="container">
-			<div class="">
-				<div class="col-md-12 text-center">
-					<p>&copy; DIM Foundation. All Rights Reserved. </p>	
-				</div>
-			</div>
-			<!-- <div class="row">
-				<div class="col-md-12 text-center">
-					<ul class="social social-circle">
-						<li><a href="#"><i class="icon-twitter"></i></a></li>
-						<li><a href="#"><i class="icon-facebook"></i></a></li>
-						<li><a href="#"><i class="icon-youtube"></i></a></li>
-					</ul>
-				</div>
-			</div> -->
-		</div>
-	</footer>
-
-	
-	<!-- jQuery -->
-	<script src="js/jquery.min.js"></script>
-	<!-- jQuery Easing -->
-	<script src="js/jquery.easing.1.3.js"></script>
-	<!-- Bootstrap -->
-	<script src="js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Stellar Parallax -->
-	<script src="js/jquery.stellar.min.js"></script>
-	<!-- Counter -->
-	<script src="js/jquery.countTo.js"></script>
-	<!-- Magnific Popup -->
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<script src="js/magnific-popup-options.js"></script>
-	<!-- Google Map -->
-	<!-- <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCefOgb1ZWqYtj7raVSmN4PL2WkTrc-KyA&sensor=false"></script>
-	<script src="js/google_map.js"></script> -->
-
-	<!-- Main JS (Do not remove) -->
-	<script src="js/main.js"></script>
-
-	</body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DIM — Decentralized Instant Messaging Protocol</title>
+  <meta name="description" content="Build encrypted messaging into your application with DIM. Explore the identity and message formats, the protocol specification and six open-source SDKs.">
+  <link rel="canonical" href="https://www.dim.chat/">
+  <link rel="icon" href="favicon.ico">
+  <meta property="og:title" content="DIM — Decentralized Instant Messaging Protocol">
+  <meta property="og:description" content="Follow a message from sender to recipient and explore the open-source SDKs.">
+  <meta property="og:url" content="https://www.dim.chat/">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/dim.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./" aria-label="DIM home">ĐIM</a>
+    <nav aria-label="Main">
+      <a href="#protocol">Protocol</a>
+      <a href="#sdks">SDKs</a>
+      <a href="#applications">Applications</a>
+    </nav>
+    <a class="github" href="https://github.com/dimchat">GitHub ↗</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="label">Decentralized Instant Messaging Protocol</p>
+        <h1>Private messages<br>between apps<span>.</span></h1>
+        <p class="intro">DIM gives people and agents a way to exchange end-to-end encrypted messages across applications. Each peer controls its own identity.</p>
+        <div class="actions">
+          <a class="primary" href="#sdks">Explore SDKs ↓</a>
+          <a href="https://github.com/dimchat/DIMP">Read the protocol ↗</a>
+        </div>
+      </div>
+      <figure>
+        <div class="signal" aria-hidden="true">
+          <canvas width="1100" height="540"></canvas>
+          <span>Alice</span><span>Bob</span>
+        </div>
+        <figcaption>
+          <div class="steps" hidden role="group" aria-label="Message stages">
+            <button aria-pressed="true" data-stage="0">Compose</button>
+            <button aria-pressed="false" data-stage="1">Transmit</button>
+            <button aria-pressed="false" data-stage="2">Receive</button>
+          </div>
+          <div aria-live="polite">
+            <div class="stage">
+              <code>“Meet me at the library.”</code>
+              <p>Alice checks Bob’s public key and addresses the message to his DIM ID.</p>
+            </div>
+            <div class="stage">
+              <code>Encrypted payload · Signed by Alice</code>
+              <p>Alice’s app encrypts the message and signs the ciphertext. The packet travels directly or through a relay.</p>
+            </div>
+            <div class="stage">
+              <code>“Meet me at the library.”</code>
+              <p>Bob’s app verifies Alice’s signature, then uses his private key to recover the message.</p>
+            </div>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="protocol">
+      <p class="label">Protocol</p>
+      <h2>How DIM works</h2>
+      <div class="columns">
+        <article>
+          <h3>Identity <span>名可名 · MKM</span></h3>
+          <p>How can Bob verify Alice’s identity? Ming Ke Ming defines how to check the binding between her DIM ID and public key, and how to verify her signed identity documents.</p>
+          <a href="https://github.com/dimchat/DIMP/blob/master/MingKeMing-Identity.md">Identity specification ↗</a>
+        </article>
+        <article>
+          <h3>Messaging <span>道可道 · DKD</span></h3>
+          <p>Dao Ke Dao defines the envelope and content of a message. It describes how an app represents the original message, its encrypted form and the signed packet.</p>
+          <a href="https://github.com/dimchat/DIMP/blob/master/DaoKeDao-Message.md">Message specification ↗</a>
+        </article>
+      </div>
+      <p class="transport">Two apps can exchange packets over a shared transport. An optional Station can help peers look up identity documents, relay messages and hold them while a recipient is offline.</p>
+      <div class="actions">
+        <a href="DIM_whitepaper_EN.pdf">White paper (PDF) ↗</a>
+        <a href="https://github.com/dimchat/DIMP/blob/master/zh-CN/TechnicalWhitePaper.md" lang="zh-CN">中文白皮书 ↗</a>
+        <a href="https://vimeo.com/381435904">DIM in a nutshell ↗</a>
+      </div>
+    </section>
+    <section id="sdks">
+      <p class="label">Open source</p>
+      <h2>Build with DIM</h2>
+      <div class="languages">
+        <a href="https://github.com/dimchat/sdk-py">Python SDK <span>↗</span></a>
+        <a href="https://github.com/dimchat/sdk-js">JavaScript SDK <span>↗</span></a>
+        <a href="https://github.com/dimchat/sdk-go">Go SDK <span>↗</span></a>
+        <a href="https://github.com/dimchat/sdk-dart">Dart SDK <span>↗</span></a>
+        <a href="https://github.com/dimchat/sdk-java">Java SDK <span>↗</span></a>
+        <a href="https://github.com/dimchat/sdk-objc">Objective-C SDK <span>↗</span></a>
+      </div>
+      <a href="https://github.com/dimchat">Browse core libraries and plugins ↗</a>
+    </section>
+    <section id="applications">
+      <p class="label">Ecosystem</p>
+      <h2>Applications</h2>
+      <div class="languages">
+        <a href="https://github.com/dimpart/demo-web">Web demo <span>↗</span></a>
+        <a href="https://github.com/dimpart/demo-android">Android demo <span>↗</span></a>
+        <a href="https://github.com/dimpart/demo-ios">iOS demo <span>↗</span></a>
+        <a href="https://tokentalk.app/">TokenTalk <span>↗</span></a>
+        <a href="https://token-talk.oss-cn-shenzhen.aliyuncs.com/dimchat.apk">DIM Chat (APK) <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>© DIM Foundation</span>
+    <a href="mailto:contact@dim.chat">contact@dim.chat</a>
+    <a href="https://github.com/dimchat/DIMP/issues">Protocol discussions ↗</a>
+  </footer>
+  <script src="js/message.js"></script>
+</body>
 </html>
-
