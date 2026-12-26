@@ -114,7 +114,6 @@ footer span { margin-right: auto; }
   .stage { min-height: 8.1rem; }
 }
 
-.brand img { filter: invert(1); mix-blend-mode: screen; }
 .signal { background-size: 24px 24px; }
 .steps, .languages, nav, .archive { font-family: "SFMono-Regular", Consolas, monospace; }
 #signature { text-align: center; }
