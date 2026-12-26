@@ -15,7 +15,7 @@
 </head>
 <body>
   <header>
-    <a class="brand" href="./" aria-label="DIM home"><img src="images/dim-logo.png" alt="" width="38" height="38">DIM</a>
+    <a class="brand" href="./" aria-label="DIM home"><span class="brand-icon"><img src="images/dim-logo.png" alt="" width="30" height="30"></span>DIM</a>
     <nav aria-label="Main">
       <a href="#protocol">Protocol</a>
       <a href="#sdks">SDKs</a>
@@ -34,7 +34,8 @@
           <a href="https://github.com/dimchat/DIMP">Read DIMP ↗</a>
         </div>
       </div>
-      <figure>
+      <figure class="inspector window">
+        <div class="titlebar"><span>DIM Packet Inspector</span></div>
         <div class="signal" aria-hidden="true">
           <canvas width="1100" height="540"></canvas>
           <span>Alice</span><span>Bob</span>
@@ -94,17 +95,26 @@
         <a href="https://github.com/dimchat/sdk-java">Java SDK <span>↗</span></a>
         <a href="https://github.com/dimchat/sdk-objc">Objective-C SDK <span>↗</span></a>
       </div>
-      <a href="https://github.com/dimchat">Browse core libraries and plugins ↗</a>
+      <div class="actions">
+        <a href="https://github.com/dimchat">Core libraries and plugins ↗</a>
+        <a href="https://github.com/dimpart">DIM application examples ↗</a>
+      </div>
     </section>
     <section id="signature" aria-label="Moky’s signature">
-      <figure lang="zh-CN">
-        <blockquote>我要这天，再遮不住我眼；<br>
+      <figure class="signature window">
+        <div class="titlebar"><span>Moky’s Signature</span></div>
+        <blockquote lang="zh-CN">我要这天，再遮不住我眼；<br>
           我要这地，再埋不了我心。<br>
           我要这众生，都明白我意；<br>
           我要那诸佛，都烟消云散！</blockquote>
-        <figcaption>—— 齐天 @2018.12.12</figcaption>
+        <figcaption>
+          <span lang="zh-CN">—— 齐天 @2018.12.12</span>
+          <div class="signature-links">
+            <a href="https://github.com/moky">Moky on GitHub ↗</a>
+            <a href="https://github.com/dimchat/dimchat.github.io/blob/840af39ec7997727452d0d4e4c8f4019105d79f5/index.html">Original page ↗</a>
+          </div>
+        </figcaption>
       </figure>
-      <a class="archive" href="https://github.com/dimchat/dimchat.github.io/blob/840af39ec7997727452d0d4e4c8f4019105d79f5/index.html">Moky · Original page ↗</a>
     </section>
   </main>
   <footer>
